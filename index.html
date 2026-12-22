@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShelfWise</title>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <a href="#dashboard" class="logo"><span class="logo-icon">📚</span><span>ShelfWise</span></a>
+    </div>
+    <nav class="nav">
+      <a href="#dashboard" class="nav-link" data-route="dashboard"><span class="nav-icon">📊</span> Dashboard</a>
+      <a href="#items" class="nav-link" data-route="items"><span class="nav-icon">📋</span> Books</a>
+      <a href="#logs" class="nav-link" data-route="logs"><span class="nav-icon">📝</span> Reading Log</a>
+      <a href="#settings" class="nav-link" data-route="settings"><span class="nav-icon">⚙️</span> Settings</a>
+    </nav>
+  </aside>
+  <div class="main-wrapper">
+    <header class="topbar"><button id="nav-toggle" aria-label="Menu">☰</button><strong>ShelfWise</strong></header>
+    <main id="main-content"></main>
+  </div>
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/router.js"></script>
+  <script src="js/core/app.js"></script>
+  <script src="js/modules/dashboard.js"></script>
+  <script src="js/modules/items.js"></script>
+  <script src="js/modules/logs.js"></script>
+  <script src="js/modules/settings.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
