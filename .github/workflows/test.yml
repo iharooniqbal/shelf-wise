@@ -1,0 +1,27 @@
+name: Validate
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check required files exist
+        run: |
+          test -f index.html
+          test -f js/main.js
+          test -f js/core/storage.js
+          test -f css/main.css
+          echo "All required files present"
+
+      - name: Count project files
+        run: |
+          echo "JS files: $(find js -name '*.js' | wc -l)"
+          echo "CSS files: $(find css -name '*.css' | wc -l)"
+          echo "Total files: $(find . -type f | wc -l)"
